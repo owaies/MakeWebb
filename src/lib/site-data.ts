@@ -17,7 +17,7 @@ export const services = [
 ];
 
 export const founders = [
-  { name: "Mohammed Owaies", role: "AI/ML Engineer", focus: "AI · ML · DATA", portfolio: "https://owaies-portfolio.base44.app", github: "https://github.com/owaies", linkedin: "https://www.linkedin.com/in/mohammed-owaies-507b4a398", email: "owaies786@gmail.com", phone: "7619329863" },
+  { name: "Mohammed Owaies", role: "AI/ML Engineer", focus: "AI · ML · DATA", portfolio: "https://owaies-portfolio.vercel.app", github: "https://github.com/owaies", linkedin: "https://www.linkedin.com/in/mohammed-owaies-507b4a398", email: "owaies786@gmail.com", phone: "7619329863" },
   { name: "Mohammed Afaf Hassan", role: "Web Developer", focus: "WEB · APPS · UI/UX", portfolio: "https://afaf.base44.app", github: "https://github.com/afaf-app", linkedin: "https://www.linkedin.com/in/mansafaf", email: "kingahassan786@gmail.com", phone: "8073818817" },
 ];
 
